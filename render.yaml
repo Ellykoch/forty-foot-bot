@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: forty-foot-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TELEGRAM_TOKEN
+        sync: false
+      - key: CHAT_ID
+        sync: false
+      - key: WORLDTIDES_KEY
+        sync: false
